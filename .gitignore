@@ -1,0 +1,5 @@
+# Bao cao nop rieng, khong dua len repo
+*.docx
+~$*
+__pycache__/
+*.pyc
